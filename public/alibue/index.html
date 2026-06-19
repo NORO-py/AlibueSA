@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+  <meta name="theme-color" content="#1f3a2e" />
+  <title>ALIBUE — Gestión Avícola</title>
+  <meta name="description" content="Sistema profesional de gestión de producción avícola para ALIBUE." />
+  <link rel="stylesheet" href="./assets/css/main.css" />
+  <link rel="stylesheet" href="./assets/css/dashboard.css" />
+  <link rel="stylesheet" href="./assets/css/forms.css" />
+  <link rel="stylesheet" href="./assets/css/responsive.css" />
+  <script defer src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/jspdf@2.5.1/dist/jspdf.umd.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/jspdf-autotable@3.8.2/dist/jspdf.plugin.autotable.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/xlsx@0.18.5/dist/xlsx.full.min.js"></script>
+</head>
+<body>
+  <header class="app-header">
+    <div class="brand">
+      <div class="brand-mark" aria-hidden="true"></div>
+      <div class="brand-text">
+        <h1>ALIBUE</h1>
+        <span>Gestión Avícola</span>
+      </div>
+    </div>
+    <div class="header-meta">
+      <span id="header-user" class="user-badge"></span>
+      <button id="logout-btn" class="ghost-btn" hidden>Salir</button>
+    </div>
+  </header>
+
+  <main id="app-root" class="app-root"></main>
+
+  <footer class="app-footer">
+    <small>Creado por Aparicio Agustín</small>
+  </footer>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <div id="modal-root"></div>
+
+  <script src="./assets/js/utils.js"></script>
+  <script src="./assets/js/database.js"></script>
+  <script src="./assets/js/auth.js"></script>
+  <script src="./assets/js/alerts.js"></script>
+  <script src="./assets/js/statistics.js"></script>
+  <script src="./assets/js/reports.js"></script>
+  <script src="./assets/js/tasks.js"></script>
+  <script src="./assets/js/app.js"></script>
+</body>
+</html>
